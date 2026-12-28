@@ -195,7 +195,8 @@ function title() {
   mount(el('section.title', {}, el('div.fly', { 'aria-hidden': 'true' }, img('em_fear'), ...['op_run1', 'p_bug', 'p_bug', 'em_anger'].map(n => img(n))),
     el('h1', {}, 'האקדמיה ', el('em', {}, 'לחדר הבקרה'), ' של המוח'), el('p', {}, 'בראש של כל ילד גרים יצורים. כשהם נלחצים, מישהו צריך להיכנס פנימה ולעזור. מישהו כמוך!'),
     el('button.btn.play', { 'data-play': 1, onclick: () => go(last) }, P[last - 1] && P[last - 1].g ? 'להמשיך לשחק' : 'יאללה, מתחילים!'),
-    el('div.foot', {}, ...st), el('p', { style: 'font-size:1rem' }, `כמה ילדים על אותו מכשיר? כל אחד בעמדה משלו. ההתקדמות נשמרת רק כאן. · גרסה ${VERSION}`)));
+    el('div.foot', {}, ...st), el('p', { style: 'font-size:1rem' }, `כמה ילדים על אותו מכשיר? כל אחד בעמדה משלו. ההתקדמות נשמרת רק כאן. · גרסה ${VERSION}`),
+    el('p.copy', {}, '© 2026 אריאל בן הרוש · כל הזכויות שמורות')));
 }
 const VERSION = 7;
 const intro = () => address();

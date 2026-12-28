@@ -279,6 +279,7 @@ dialog.res{grid-template-columns:1fr;width:min(560px,calc(100% - 1.6rem))}.res .
 .fly{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}.fly img{position:absolute;filter:drop-shadow(0 0 22px rgba(0,0,0,.6))}
 .fly img:nth-child(1){height:46vh;left:3vw;top:15vh;transform:scaleX(-1);animation:hov 2.6s ease-in-out infinite}.fly img:nth-child(2){height:20vh;left:41vw;bottom:9vh;animation:run .42s steps(2) infinite}.fly img:nth-child(3){height:11vh;left:29vw;bottom:9vh;animation:hop .6s ease-in-out infinite alternate}.fly img:nth-child(4){height:8vh;left:23vw;bottom:9vh;animation:hop .5s .2s ease-in-out infinite alternate}.fly img:nth-child(5){height:17vh;left:5vw;bottom:9vh;transform:scaleX(-1)}
 @keyframes hov{50%{translate:1.5vw -3vh}}@keyframes run{50%{translate:0 -1.2vh}}@keyframes hop{to{translate:0 -3vh}}
+.title .copy{font-size:.95rem;margin:0;color:var(--mist)}
 .title h1,.title p,.title .foot,.title .btn{z-index:1}
 @media(max-width:900px){.fly img:nth-child(1){height:30vh;top:9vh}.fly img:nth-child(n+2){display:none}}
 
